@@ -1,0 +1,459 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&family=Geist:wght@100..900&family=Sora:wght@100..800&display=swap');
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+header {
+    .headerfirst {
+        background-image: url(img/backgroundpng.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+
+        &_container {
+            width: 100%;
+            max-width: 1216px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            padding-top: 38px;
+            padding-bottom: 38px;
+
+            &--text {
+                font-size: 19.200000762939453px;
+                font-family: Sora;
+                color: #151d26;
+                font-weight: 400;
+                letter-spacing: 0%;
+                text-decoration: none;
+            }
+
+            &_nav {
+                width: 100%;
+                max-width: 342px;
+                display: flex;
+                justify-content: space-between;
+
+                &--link {
+                font-size: 18px;
+                font-family: Geist;
+                color: #151d26;
+                font-weight: 500;
+                line-height: 28px;
+                letter-spacing: 0%;
+                position: relative; 
+                text-decoration: none;
+                color: #333;
+                padding-bottom: 2px;
+
+                &::after {
+                    content: '';
+                    position: absolute;
+                    left: 0;
+                    bottom: 0;
+                    width: 0;             
+                    height: 2px;         
+                    background-color: #3398db; 
+                    transition: width 0.3s ease; 
+                }
+
+                &:hover {
+                    color: #3398db;
+                    &::after {
+                    width: 100%;       
+                    }
+                }
+                }
+
+                &--img {
+                    width: 100%;
+                    max-width: 10px;
+                }
+            }
+        }
+
+        .headersecond {
+            width: 100%;
+            max-width: 1216px;
+            margin: 0 auto;
+
+            &--title {
+                width: 100%;
+                max-width: 1014px;
+                font-size: 120px;
+                font-family: Geist;
+                color: #151d26;
+                font-weight: 400;
+                line-height: 144px;
+                letter-spacing: 0%;
+                padding-bottom: 24px;
+            }
+
+            &--text {
+                width: 900px;
+                font-size: 18px;
+                font-family: Geist Mono;
+                color: #151d26;
+                font-weight: 400;
+                line-height: 27px;
+                letter-spacing: 0%;
+                padding-bottom: 68px;
+            }
+        }
+
+        &_box {
+            width: 100%;
+            max-width: 1250px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: flex-end;
+
+            &--text {
+                width: 592px;
+                font-size: 18px;
+                font-family: Geist Mono;
+                color: #151d26;
+                font-weight: 400;
+                line-height: 27px;
+                letter-spacing: 0%;
+                padding-bottom: 244px;
+            }
+        }
+    }
+}
+
+main {
+    .expertise {
+        background-image: url(img/backgrroundmain.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+
+        &_container {
+            width: 100%;
+            max-width: 1216px;
+            margin: 0 auto;
+
+            &--title {
+                font-size: 74px;
+                font-family: Geist;
+                color: #151d26;
+                font-weight: 400;
+                line-height: 89px;
+                letter-spacing: 0%;
+                padding-top: 58px;
+                padding-bottom: 24px;
+            }
+
+            &--text {
+                width: 1014px;
+                font-size: 18px;
+                font-family: Geist Mono;
+                color: #151d26;
+                font-weight: 400;
+                line-height: 27px;
+                letter-spacing: 0%;
+                padding-bottom: 45px;
+            }
+
+            &_box1 {
+                width: 100%;
+                max-width: 1216px;
+                display: flex;
+                justify-content: space-between;
+                gap: 23px;
+
+                &_boxs {
+                    width: 100%;
+                    max-width: 392px;
+                    background-image: url(img/expertisekardback.png);
+                    padding-bottom: 28px;
+
+
+                    &--title {
+                        font-size: 28px;
+                        font-family: Geist;
+                        color: #3398db;
+                        font-weight: 400;
+                        line-height: 34px;
+                        letter-spacing: 0%;
+                        padding-top: 24px;
+                        padding-bottom: 11px;
+                    }
+
+                    &--text {
+                        font-size: 18px;
+                        font-family: Geist Mono;
+                        color: #517193;
+                        font-weight: 400;
+                        line-height: 27px;
+                        letter-spacing: 0%;
+                    }
+                }
+
+                &_boxs1 {
+                        width: 100%;
+                        max-width: 389px;
+                        background-image: url(img/expertisekardback.png);
+                        padding-left: 23px;
+                    }
+                
+                &_boxs2 {
+                        width: 100%;
+                        max-width: 389px;
+                        background-image: url(img/expertisekardback.png);
+                        padding-top: 100px;
+                        padding-left: 23px;
+                    }
+            }
+        }
+    }
+
+    .choosecompany {
+        background-image: url(img/backgroundmain2.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+
+        &_container {
+            width: 100%;
+            max-width: 1216px;
+            margin: 0 auto;
+            padding-top: 250px;
+
+            &--title {
+                font-size: 74px;
+                font-family: Geist;
+                color: #151d26;
+                font-weight: 400;
+                line-height: 89px;
+                letter-spacing: 0%;
+                padding-bottom: 24px;
+            }
+
+            &--text {
+                width: 1014px;
+                font-size: 18px;
+                font-family: Geist Mono;
+                color: #151d26;
+                font-weight: 400;
+                line-height: 27px;
+                letter-spacing: 0%;
+                padding-bottom: 45px;
+            }
+
+            &_box {
+                width: 100%;
+                max-width: 1216px;
+                display: flex;
+                justify-content: space-between;
+                padding-bottom: 96px;
+
+                &_background1 {
+                    width: 100%;
+                    max-width: 389px;
+                    background-image: url(img/expertisekardback.png);
+
+                    &_box1 {
+                        width: 100%;
+                        max-width: 341px;
+                        margin: 0 auto;
+
+                        &--img {
+                            width: 100%;
+                            max-width: 341px;
+                            padding-top: 24px;
+                        }
+                        
+                        &--title {
+                            font-size: 28px;
+                            font-family: Geist;
+                            color: #3398db;
+                            font-weight: 400;
+                            line-height: 34px;
+                            letter-spacing: 0%;
+                            padding-bottom: 11px;
+                        }
+
+                        &--text {
+                            font-size: 18px;
+                            font-family: Geist Mono;
+                            color: #517193;
+                            font-weight: 400;
+                            line-height: 27px;
+                            letter-spacing: 0%;
+                            padding-bottom: 48px;
+                        }
+                    }
+                }
+
+                &_background2 {
+                    width: 100%;
+                    max-width: 389px;
+                    background-image: url(img/expertisekardback.png);
+                    margin-top: 56px;
+
+                    &_box2 {
+                        width: 100%;
+                        max-width: 341px;
+                        margin: 0 auto;
+
+                        &--img {
+                            width: 100%;
+                            max-width: 341px;
+                            padding-top: 24px;
+                        }
+
+                        &--title {
+                            font-size: 28px;
+                            font-family: Geist;
+                            color: #3398db;
+                            font-weight: 400;
+                            line-height: 34px;
+                            letter-spacing: 0%;
+                            padding-bottom: 11px;
+                        }
+
+                        &--text {
+                            font-size: 18px;
+                            font-family: Geist Mono;
+                            color: #517193;
+                            font-weight: 400;
+                            line-height: 27px;
+                            letter-spacing: 0%;
+                        }
+                    }
+                }
+
+                &_background3 {
+                    width: 100%;
+                    max-width: 389px;
+                    background-image: url(img/expertisekardback.png);
+
+                    &_box3 {
+                        width: 100%;
+                        max-width: 341px;
+                        margin: 0 auto;
+
+                        &--img {
+                            width: 100%;
+                            max-width: 341px;
+                            padding-top: 24px;  
+                        }
+
+                        &--title {
+                            font-size: 28px;
+                            font-family: Geist;
+                            color: #3398db;
+                            font-weight: 400;
+                            line-height: 34px;
+                            letter-spacing: 0%;
+                            padding-bottom: 11px;
+                        }
+
+                        &--text {
+                            font-size: 18px;
+                            font-family: Geist Mono;
+                            color: #517193;
+                            font-weight: 400;
+                            line-height: 27px;
+                            letter-spacing: 0%;
+                            padding-bottom: 48px;  
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+footer {
+    background-image: url(img/backgroundfooter\ \(2\).png);
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    .contact {
+        width: 100%;
+        max-width: 1216px;
+        margin: 0 auto;
+
+        &_container {
+            width: 100%;
+            max-width: 1216px;
+            margin: 0 auto;
+
+            &--title {
+                font-size: 74px;
+                font-family: Geist;
+                color: #151d26;
+                font-weight: 400;
+                line-height: 89px;
+                letter-spacing: 0%;
+                padding-top: 96px;
+                padding-bottom: 24px;
+            }
+
+            &--text {
+                width: 1014px;
+                font-size: 18px;
+                font-family: Geist Mono;
+                color: #151d26;
+                font-weight: 400;
+                line-height: 27px;
+                letter-spacing: 0%;
+                padding-bottom: 45px;
+            }
+
+            &_box {
+                width: 100%;
+                max-width: 1216px;
+                display: flex;
+                justify-content: space-between;
+                background-image: url(img/expertisekardback.png);
+                padding-bottom: 45px;
+
+                &_boxs {
+                    width: 100%;
+                    max-width: 341px;
+                    padding-top: 24px;
+                    padding-bottom: 24px;
+
+                    &--title {
+                        font-size: 28px;
+                        font-family: Geist;
+                        color: #3398db;
+                        font-weight: 400;
+                        line-height: 34px;
+                        letter-spacing: 0%;
+                        padding-top: 24px;
+                        padding-bottom: 11px;
+                    }
+
+                    &--text {
+                        font-size: 18px;
+                        font-family: Geist Mono;
+                        color: #517193;
+                        font-weight: 400;
+                        line-height: 27px;
+                        letter-spacing: 0%;
+                    }
+                }
+            }
+        }
+    }
+
+    .linefooter {
+        width: 100%;
+        max-width: 1216px;
+        margin: 0 auto;
+        padding-bottom: 45px;
+
+        &--img {
+            width: 100%;
+            max-width: 1216px;
+            height: 2px;
+        }
+    }
+
+    
+}
